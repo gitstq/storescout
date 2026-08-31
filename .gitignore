@@ -1,0 +1,28 @@
+# Binaries & build output
+/storescout
+/dist/
+/build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace/vendor
+/vendor/
+
+# Local runtime data & caches (never commit personal snapshots)
+/localdata/
+*.jsonl
+watchlist.json
+config.json
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
